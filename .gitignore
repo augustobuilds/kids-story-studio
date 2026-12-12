@@ -7,8 +7,8 @@ output/
 *.mp4
 *.mov
 *.wav
-.env
-.env.*
 .look-target.png
 node_modules/
 out/
+.env*
+!.env.example
